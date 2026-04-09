@@ -466,43 +466,42 @@ export default function App() {
           <FadeIn>
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-0 rounded-[3rem] overflow-hidden border border-white/10">
               
-              <div className="bg-purple-600 p-12 md:p-20 flex flex-col justify-center">
-                <div className="w-16 h-16 rounded-full border-4 border-white flex items-center justify-center relative mb-12">
-                  <div className="w-4 h-4 bg-white rounded-full"></div>
-                  <div className="absolute -left-2 -top-2 w-5 h-5 border-t-4 border-l-4 border-black/30"></div>
-                  <div className="absolute -right-2 -bottom-2 w-5 h-5 border-b-4 border-r-4 border-black/30"></div>
-                </div>
-                
-                <h2 className="text-6xl md:text-8xl font-medium tracking-tighter mb-8 leading-[0.9] text-white">
-                  Let's get<br/>started.
-                </h2>
-                <p className="text-2xl text-white/90 mb-12 font-light">Book a free 30-minute discovery call today.</p>
-              </div>
-
-              <div className="bg-gray-900 p-12 md:p-20 flex flex-col justify-center">
-                <h3 className="text-4xl md:text-5xl font-medium mb-12">Ready to give your brand a <span className="text-purple-400">nudge?</span></h3>
+              <div className="bg-gray-900 p-12 md:p-16 xl:p-20 flex flex-col justify-center">
+                <h3 className="text-4xl md:text-5xl font-medium mb-8">Ready to give your brand a <span className="text-purple-400">nudge?</span></h3>
+                <p className="text-xl text-white/80 mb-12 font-light">Book a free 30-minute discovery call using the calendar, or reach out directly.</p>
                 
                 <div className="space-y-6 mb-16">
                   <a href="mailto:littlenudgemarketing@gmail.com" className="flex items-center gap-6 p-6 rounded-2xl bg-black border border-white/10 hover:border-purple-500 transition-all group">
-                    <Mail className="w-6 h-6 text-white/50 group-hover:text-purple-400 transition-colors" />
-                    <span className="text-lg md:text-xl text-white/90 font-medium">littlenudgemarketing@gmail.com</span>
+                    <Mail className="w-6 h-6 text-white/50 group-hover:text-purple-400 transition-colors shrink-0" />
+                    <span className="text-lg md:text-xl text-white/90 font-medium break-all">littlenudgemarketing@gmail.com</span>
                   </a>
                   
                   <a href="https://littlenudge.co.uk" target="_blank" rel="noreferrer" className="flex items-center gap-6 p-6 rounded-2xl bg-black border border-white/10 hover:border-purple-500 transition-all group">
-                    <Globe className="w-6 h-6 text-white/50 group-hover:text-purple-400 transition-colors" />
+                    <Globe className="w-6 h-6 text-white/50 group-hover:text-purple-400 transition-colors shrink-0" />
                     <span className="text-lg md:text-xl text-white/90 font-medium">littlenudge.co.uk</span>
                   </a>
 
                   <a href="tel:07960423976" className="flex items-center gap-6 p-6 rounded-2xl bg-black border border-white/10 hover:border-purple-500 transition-all group">
-                    <Phone className="w-6 h-6 text-white/50 group-hover:text-purple-400 transition-colors" />
+                    <Phone className="w-6 h-6 text-white/50 group-hover:text-purple-400 transition-colors shrink-0" />
                     <span className="text-lg md:text-xl text-white/90 font-medium">07960 423976</span>
                   </a>
                 </div>
 
-                <div className="space-y-2 text-sm text-white/40 pt-8 border-t border-white/10">
+                <div className="space-y-2 text-sm text-white/40 pt-8 border-t border-white/10 mt-auto">
                   <p>Workshops from £1,249 · Fractional from £750/month</p>
                   <p>Bespoke packages from £2,000</p>
                 </div>
+              </div>
+
+              <div className="bg-black w-full min-h-[700px] bg-gradient-to-br from-black to-gray-950 flex flex-col justify-center border-t lg:border-t-0 lg:border-l border-white/10 p-2 sm:p-4 lg:p-0">
+                <iframe
+                  src="https://calendly.com/littlenudgemarking/30min?hide_event_type_details=1&hide_gdpr_banner=1&theme=dark&background_color=000000&text_color=ffffff&primary_color=a855f7"
+                  width="100%"
+                  height="100%"
+                  frameBorder="0"
+                  className="w-full h-full min-h-[650px] lg:min-h-[750px] rounded-3xl lg:rounded-none"
+                  title="Schedule a Discovery Call"
+                ></iframe>
               </div>
 
             </div>
